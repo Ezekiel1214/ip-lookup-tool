@@ -1,6 +1,6 @@
 # IP Address Lookup Tool
 
-A free web application to lookup IP addresses, check internet speed, and view location information.
+A free web application to look up IP addresses, check internet speed, and view location information.
 
 ## Features
 - 🌐 IP address lookup for any domain
@@ -11,7 +11,7 @@ A free web application to lookup IP addresses, check internet speed, and view lo
 - 🔄 Search history
 
 ## Live Demo
-Visit: [Your URL will be here after deployment]
+Visit: https://ezekiel1214.github.io/ip-lookup-tool/
 
 ## Technologies Used
 - HTML5
